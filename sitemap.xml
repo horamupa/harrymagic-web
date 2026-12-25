@@ -121,6 +121,66 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/guides/"/>
   </url>
   <url>
+    <loc>https://harrymagic.app/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/de/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/fr/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/es/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/pt-br/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/ru/harry-the-owl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/"/>
+  </url>
+  <url>
     <loc>https://harrymagic.app/support/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/support/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/support/"/>
@@ -179,6 +239,66 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/support/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/support/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/de/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/fr/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/es/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/pt-br/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
+  </url>
+  <url>
+    <loc>https://harrymagic.app/ru/harry-the-owl/support/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://harrymagic.app/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://harrymagic.app/de/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://harrymagic.app/fr/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://harrymagic.app/es/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://harrymagic.app/pt-br/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://harrymagic.app/ru/harry-the-owl/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://harrymagic.app/harry-the-owl/support/"/>
   </url>
   <url>
     <loc>https://harrymagic.app/best-potion-making-games/</loc>

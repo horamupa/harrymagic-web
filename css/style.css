@@ -139,6 +139,16 @@ tbody th { font-weight: 500; }
 .support button { margin-top: 1.4rem; }
 .fail { margin-top: 1rem; color: #8f1d12; }
 
+/* Harry the Owl: окно с совой справа уходит в темноту под пергаментом */
+.owl { position: relative; background: var(--night); padding: 7rem 1.25rem 4.5rem; overflow: hidden; }
+.owl .stage-in { position: relative; min-height: 26rem; align-items: center; }
+.owl-art { position: absolute; top: 0; right: 0; width: 64%; height: 100%; object-fit: cover; object-position: 52% 32%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 38%); mask-image: linear-gradient(90deg, transparent, #000 38%); }
+.soon, .soon:hover { cursor: default; transform: none; text-wrap: balance; }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.shots img { border-radius: 16px; }
+main > section.owl-how { max-width: 780px; }
+.owl-how p + p { margin-top: .7rem; }
+
 footer { max-width: 1120px; margin: 3rem auto 0; padding: 1.5rem 1.25rem 2.5rem; border-top: 1px solid rgba(184, 169, 209, .25); font-size: 1rem; color: var(--haze); }
 .links { display: flex; flex-wrap: wrap; gap: .2rem 1.3rem; margin-bottom: .6rem; }
 .disclaimer { max-width: 70ch; margin-bottom: .6rem; }
@@ -153,6 +163,10 @@ footer { max-width: 1120px; margin: 3rem auto 0; padding: 1.5rem 1.25rem 2.5rem;
   .steps ol, .split, .potions { grid-template-columns: minmax(0, 1fr); }
   .split.flip > div { order: 0; }
   .article { padding-top: 1.5rem; }
+  .owl { padding: 0 1rem 1.5rem; }
+  .owl-art { position: static; width: calc(100% + 2rem); max-width: none; height: auto; aspect-ratio: 4 / 3; margin: 0 -1rem -1.5rem; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .owl .stage-in { min-height: 0; }
+  .shots { grid-template-columns: repeat(2, 1fr); gap: .8rem; }
   .cta { min-width: 0; width: 100%; padding: 1.05rem 1.5rem; font-size: 1.12rem; }
 }
 
